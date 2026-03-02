@@ -35,6 +35,9 @@ A curated list of awesome JSON datasets that don't require authentication.
 
 > Pro Tip: Check out [Cryptocurrency Market Capitalizations](https://api.coinmarketcap.com/v1/ticker/) for more cryptocurrency prices.
 
+## Cryptocurrency
+* [Agent Gateway Crypto Feeds](https://agent-gateway-kappa.vercel.app) - Real-time JSON API for 150+ cryptocurrency prices and Hyperliquid perpetual futures data. No API key required.
+
 ## Climate
 
 * [US Annual Average Temperature and Anomaly](https://www.ncdc.noaa.gov/cag/time-series/us/110/00/tavg/ytd/12/1895-2016.json?base_prd=true&begbaseyear=1901&endbaseyear=2000) *(1880-2015 (vs. 1901-2000 Average)*
