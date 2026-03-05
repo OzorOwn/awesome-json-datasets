@@ -144,6 +144,7 @@ A curated list of awesome JSON datasets that don't require authentication.
 * [stream](http://httpbin.org/stream/10)
 * [delay](http://httpbin.org/delay/3)
 * [cache](http://httpbin.org/cache/60) *(`60` === `60 seconds`)*
+* [Frostbyte IP Geolocation](https://frostbyte-api.vercel.app/ip/json) *(Returns your IP, city, region, country, ISP, coordinates, and timezone — no auth required)*
 
 > Pro Tip: you can do **a lot** more at [http://httpbin.org](http://httpbin.org/).
 
