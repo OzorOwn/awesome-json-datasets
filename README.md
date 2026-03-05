@@ -32,6 +32,10 @@ A curated list of awesome JSON datasets that don't require authentication.
 ## Bitcoin
 * [Latest Block](https://blockchain.info/latestblock)
 * [Unconfirmed Transactions](https://blockchain.info/unconfirmed-transactions?format=json)
+* [Frostbyte Crypto Prices](https://frostbyte-api.vercel.app)
+  * [All Prices (BTC, ETH, SOL, etc.)](https://agent-gateway-kappa.vercel.app/v1/defi-trading/prices)
+  * [Bitcoin Price](https://agent-gateway-kappa.vercel.app/v1/defi-trading/price/bitcoin)
+  * [Ethereum Price](https://agent-gateway-kappa.vercel.app/v1/defi-trading/price/ethereum)
 
 > Pro Tip: Check out [Cryptocurrency Market Capitalizations](https://api.coinmarketcap.com/v1/ticker/) for more cryptocurrency prices.
 
